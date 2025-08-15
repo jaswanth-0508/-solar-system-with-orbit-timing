@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pure CSS Solar System — Orbit Timing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Pure CSS Solar System</h1>
+    <p>All motion via CSS animations. No JavaScript.</p>
+  </header>
+
+  <main class="stage">
+    <!-- Sun -->
+    <div class="sun" aria-label="Sun"></div>
+
+    <!-- Mercury -->
+    <div class="orbit mercury" aria-hidden="true">
+      <div class="planet mercury" aria-label="Mercury"></div>
+    </div>
+
+    <!-- Venus -->
+    <div class="orbit venus" aria-hidden="true">
+      <div class="planet venus" aria-label="Venus"></div>
+    </div>
+
+    <!-- Earth + Moon -->
+    <div class="orbit earth" aria-hidden="true">
+      <div class="planet earth" aria-label="Earth">
+        <div class="orbit moon">
+          <div class="moon-body" aria-label="Moon"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mars -->
+    <div class="orbit mars" aria-hidden="true">
+      <div class="planet mars" aria-label="Mars"></div>
+    </div>
+
+    <!-- Jupiter -->
+    <div class="orbit jupiter" aria-hidden="true">
+      <div class="planet jupiter" aria-label="Jupiter"></div>
+    </div>
+
+    <!-- Saturn (with rings) -->
+    <div class="orbit saturn" aria-hidden="true">
+      <div class="planet saturn" aria-label="Saturn"></div>
+    </div>
+
+    <!-- Uranus -->
+    <div class="orbit uranus" aria-hidden="true">
+      <div class="planet uranus" aria-label="Uranus"></div>
+    </div>
+
+    <!-- Neptune -->
+    <div class="orbit neptune" aria-hidden="true">
+      <div class="planet neptune" aria-label="Neptune"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with HTML & CSS • Tip: try system dark mode and reduced motion settings</p>
+  </footer>
+</body>
+</html>
